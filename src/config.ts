@@ -72,6 +72,13 @@ export const CATEGORIES = [
         sort: "order",
         single: true,
     },
+    {
+        id: "distinctions",
+        label: "Distinctions",
+        description: "Distinction points.",
+        sort: "order",
+        single: true,
+    },
 ] as const satisfies readonly {
     id: string;
     label: string;
