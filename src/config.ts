@@ -79,6 +79,13 @@ export const CATEGORIES = [
         sort: "order",
         single: true,
     },
+    {
+        id: "final-report",
+        label: "Final Report",
+        description: "Final technical report for ECE 542.",
+        sort: "order",
+        single: true,
+    },
 ] as const satisfies readonly {
     id: string;
     label: string;
